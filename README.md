@@ -11,4 +11,4 @@ a naive guy trying to find his place in tech. iron man got me into space, linux 
 
 ---
 
-# more about me [![Ctrl+W](https://img.shields.io/badge/PRESS-Ctrl%20%2B%20W-red?style=for-the-badge)](https://youtu.be/dQw4w9WgXcQ?si=rOObu4wlT_c5ouqG)
+# more about me [![Ctrl+W](https://img.shields.io/badge/PRESS-Ctrl%20%2B%20W-red?style=for-the-badge)](https://youtu.be/dQw4w9WgXcQ)
