@@ -7,10 +7,8 @@ a naive guy trying to find his place in tech. iron man got me into space, linux 
 🐧 **setup:** Arch, btw. no commits today = i broke my setup trying to make it prettier (AGAIN...)          
 🐍 **languages:** python is my right hand, i tease C, escaping from C++, and i know SQL for no reason         
            
-**things i've built:** [crop yield simulation: AgriTrend](https://github.com/Abhinav08bhatt/AgriTrend_simulation) and [a shell in C: sea_sh](https://github.com/Abhinav08bhatt/sea_sh) and stuff like TOR and GIT (not flexing 🤗)        
-        
-most of my apps are private, built just for me.        
+**things i've built:** *crop yield simulation* [AgriTrend](https://github.com/Abhinav08bhatt/AgriTrend_simulation) and *a shell in C* [sea_sh](https://github.com/Abhinav08bhatt/sea_sh) and more        
 
 ---
 
-# **want to know more about me?** press `Ctrl + W` 
+# more about me [![Ctrl+W](https://img.shields.io/badge/PRESS-Ctrl%20%2B%20W-red?style=for-the-badge)](https://youtu.be/dQw4w9WgXcQ?si=rOObu4wlT_c5ouqG)
