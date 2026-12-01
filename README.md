@@ -7,7 +7,7 @@ a naive guy trying to find his place in tech. iron man got me into space, linux 
 🐧 **setup:** Arch, btw. no commits today = i broke my setup trying to make it prettier (AGAIN...)          
 🐍 **languages:** python is my right hand, i tease C, escaping from C++, and i know SQL for no reason         
            
-**things i've built:** [crop yield simulation: AgriTrend](https://github.com/Abhinav08bhatt/AgriTrend_simulation) [a shell in C: sea_sh](https://github.com/Abhinav08bhatt/sea_sh)         
+**things i've built:** [crop yield simulation: AgriTrend](https://github.com/Abhinav08bhatt/AgriTrend_simulation) and [a shell in C: sea_sh](https://github.com/Abhinav08bhatt/sea_sh) and more like TOR and CEO of NASA (i am trying not to flex)        
         
 most of my apps are private, built just for me.        
 
