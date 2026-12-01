@@ -1,18 +1,16 @@
-<h1 align="center">Hi 👋, I'm Abhinav (Avi)</h1>
-<h3 align="center">Learning AppDev, Python & ROS</h3>
+# hey, i'm Avi 👋
 
-- 🔭 I’m currently working on **tarmac**
+a naive guy trying to find his place in tech. iron man got me into space, linux got me into everything else.
 
-- 🌱 I’m currently learning **ros2, gazebo, Flutter & python**
+🚀 **working toward:** a masters in space robotics, so i'm grinding **ROS 2 + Gazebo** every day (trust me...everyday) [ros2_activites](https://github.com/Abhinav08bhatt/ros2_activites)
+🎨 **on the side:** i design in Figma, build apps in **Flutter** that i actually use, and try to make them look anything but corporate [alien_](https://github.com/Abhinav08bhatt/alien_)
+🐧 **setup:** Arch, btw. no commits today = i broke my setup trying to make it prettier (AGAIN...)
+🐍 **languages:** python is my person, i tease C, escaping from C++, and i know SQL for no reason
 
-- 🤝 I’m looking for help with **ros2**
+**things i've built:** [AgriTrend](https://github.com/Abhinav08bhatt/AgriTrend_simulation) (crop yield simulation) · [sea_sh](https://github.com/Abhinav08bhatt/sea_sh) (a shell in C)
 
-- 📫 Discord **@avi_0823**
+most of my apps are private, built just for me.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://discord.gg/@avi_0823" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="@avi_0823" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+# **want to know more about me?** press `Ctrl + W` 
