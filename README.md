@@ -11,5 +11,4 @@ just a naive guy trying to find his place in tech. iron man got me into space an
 
 ---
 
-# [![Ctrl+W](https://img.shields.io/badge/more_about_me%3F_press-ctrl%2Bw-blue?style=for-the-badge&labelColor=grey)]()
 # [![Ctrl+W](https://img.shields.io/badge/more_about_me%3F_press-ctrl%2Bw-blue?style=for-the-badge&labelColor=grey)](https://youtu.be/dQw4w9WgXcQ?si=7lPFJH-d6ZNSioS8)
